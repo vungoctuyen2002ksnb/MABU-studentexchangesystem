@@ -10,10 +10,7 @@ Web trao đổi – cho tặng đồ cũ miễn phí
 ## Các bước cài đặt
 
 ### 1. Clone dự án về máy
-```sh
-git clone https://github.com/Truongtruong3804/Nhom_10_project.git
-cd Nhom_10_project
-```
+
 
 ### 2. Cài đặt dependencies
 ```sh
